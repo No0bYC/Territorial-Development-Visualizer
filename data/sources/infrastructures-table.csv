@@ -76,12 +76,11 @@ adm,carburant,Engen,prive,C,OpenStreetMap,57.6321,-20.02504,n2601373581
 adm,carburant,Engen,prive,C,OpenStreetMap,57.72328,-20.18869,n2999810934
 adm,carburant,Engen,prive,C,OpenStreetMap,57.55981,-20.49003,n4151568696
 adm,carburant,Engen,prive,C,OpenStreetMap,57.51384,-20.2908,n4995356613
-adm,carburant,Engen,prive,C,OpenStreetMap,57.73818,-20.16484,n7007557825
+adm,carburant,Engen,prive,C,OpenStreetMap,57.73848,-20.16472,n7007557825
 adm,carburant,Engen,prive,C,OpenStreetMap,57.49274,-20.29698,n9888819950
 adm,carburant,Engen,prive,C,OpenStreetMap,57.54245,-20.31539,w223723918
 adm,carburant,Engen,prive,C,OpenStreetMap,57.46834,-20.22761,w238114023
 adm,carburant,Engen,prive,C,OpenStreetMap,57.49421,-20.22354,w357803004
-adm,carburant,Engen,prive,C,OpenStreetMap,57.47244,-20.2392,w475489174
 adm,carburant,Engen,prive,C,OpenStreetMap,57.50897,-20.15614,w495655602
 adm,carburant,Engen,prive,C,OpenStreetMap,57.52567,-20.32028,w495765582
 adm,carburant,Engen,prive,C,OpenStreetMap,57.58092,-20.02055,w495918257
@@ -108,7 +107,6 @@ adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.7187,-20.20334,n2999810922
 adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.65284,-20.16542,n4621713309
 adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.55676,-20.00645,n4724452663
 adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.55344,-20.23191,n6145675643
-adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.52566,-20.51876,w223557743
 adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.44532,-20.19674,w361459657
 adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.52511,-20.14011,w509073834
 adm,carburant,Indian Oil,prive,C,OpenStreetMap,57.48218,-20.29046,w509975476
@@ -168,6 +166,7 @@ adm,carburant,Shell,prive,C,OpenStreetMap,57.50584,-20.15043,w1559869817
 adm,carburant,Shell Gas Station,prive,C,OpenStreetMap,57.69308,-20.10821,n4514926590
 adm,carburant,Station-service,prive,C,OpenStreetMap,57.70799,-20.40584,w495769210
 adm,carburant,Station-service,prive,C,OpenStreetMap,57.5087,-20.30777,w1523985178
+adm,carburant,Station-service,prive,C,OpenStreetMap,57.48591,-20.47227,w1582229733
 adm,carburant,Total,prive,C,OpenStreetMap,57.55936,-20.02384,n2129434235
 adm,carburant,Total,prive,C,OpenStreetMap,57.7875,-20.23933,n2132083052
 adm,carburant,Total,prive,C,OpenStreetMap,57.7566,-20.25586,n2132095479
@@ -717,6 +716,7 @@ edu,ecole,Beau Vallon Government School,public,C,OpenStreetMap,57.70538,-20.4171
 edu,ecole,Beekrumsing Ramlallah State Secondary School,public,C,OpenStreetMap,57.60914,-20.07735,w408746110
 edu,ecole,Beewa Mahadoo Government School,public,C,OpenStreetMap,57.69612,-20.10744,n4641492875
 edu,ecole,Bel Air State Secondary School,public,C,OpenStreetMap,57.74387,-20.26109,n2866116287
+edu,ecole,Bel Ombre Government School,public,C,OpenStreetMap,57.40265,-20.50383,w1582229114
 edu,ecole,Belle Mare Government School,public,C,OpenStreetMap,57.7761,-20.20098,w1007800743
 edu,ecole,Bethany primary School,inconnu,C,OpenStreetMap,57.47989,-20.25905,n4613362090
 edu,ecole,Bon Accueil State Secondary School,public,C,OpenStreetMap,57.67618,-20.17506,w421623948
@@ -1714,7 +1714,6 @@ parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.72198,-20.18671,w469614
 parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.48242,-20.23602,w472324406
 parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.49131,-20.23776,w473507314
 parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.49666,-20.23168,w473700046
-parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.48805,-20.24928,w473726036
 parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.65878,-20.26944,w474075660
 parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.64539,-20.277,w474075671
 parc,terrain,Terrain de sport,inconnu,C,OpenStreetMap,57.50896,-20.15658,w495655599
@@ -1989,6 +1988,7 @@ parc,terrain,Velodrome,inconnu,C,OpenStreetMap,57.53372,-20.31886,w373368766
 parc,terrain,Village Hall Volleyball Court,inconnu,C,OpenStreetMap,57.66303,-20.28534,w445064382
 parc,terrain,Ward 4 5 a Side,inconnu,C,OpenStreetMap,57.50267,-20.1753,w744181473
 parc,terrain,football Ground,inconnu,C,OpenStreetMap,57.50935,-20.28955,w1320026756
+parc,terrain,Ébène Football Ground,inconnu,C,OpenStreetMap,57.48805,-20.24928,w473726036
 projet,pompiers,Caserne de pompiers — Goodlands,public,B,L'Express (via AllAfrica),57.645,-20.035,
 projet,pompiers,Caserne de pompiers — Jin Fei,public,B,L'Express (via AllAfrica),57.535,-20.115,
 projet,pompiers,Caserne de pompiers — Montagne-Blanche,public,B,L'Express (via AllAfrica),57.628,-20.265,
@@ -2088,6 +2088,7 @@ soc,social,Mauritius Muslim Orphanage,inconnu,C,OpenStreetMap,57.50641,-20.16873
 soc,social,Maya Elderly Care,inconnu,C,OpenStreetMap,57.45042,-20.24055,w1546321699
 soc,social,Mont Ory Social Welfare Centre,public,C,OpenStreetMap,57.49198,-20.21728,w449049261
 soc,social,National Children'a Council,inconnu,C,OpenStreetMap,57.50814,-20.1599,n4983220772
+soc,social,Paradise home care,inconnu,C,OpenStreetMap,57.51828,-20.30845,w1006199955
 soc,social,SOS Children's Village,inconnu,C,OpenStreetMap,57.47408,-20.2173,w699525874
 soc,social,Sir Seewoosagur Ramgoolam Recreational Centre at Belle-Mare,public,C,OpenStreetMap,57.77247,-20.18349,w677854656
 soc,social,Social Security Office,inconnu,C,OpenStreetMap,57.46686,-20.22673,n4883354129
