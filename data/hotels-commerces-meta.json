@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-14T18:40:42+00:00",
+ "updated": "2026-12-03T22:42:59+00:00",
  "hebergements": {
   "hotel": 244,
-  "pension": 297,
+  "pension": 298,
   "residence": 189
  },
  "hotels_ref_rapproches": 0,
@@ -37,7 +37,7 @@
  "centres_ref_rapproches": 13,
  "centres_ref_ajoutes": 4,
  "fiabilite": {
-  "C": 788,
+  "C": 789,
   "B": 7,
   "D": 3
  }
